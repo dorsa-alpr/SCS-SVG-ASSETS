@@ -1,0 +1,2 @@
+# SCS-SVG-ASSETS
+EGG page
